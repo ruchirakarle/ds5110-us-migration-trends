@@ -61,15 +61,17 @@ find_folder <- function(year, type) {
 }
 
 # column positions change by year:
-#   inflow 1990-91:  code, abbr, name, returns, %, exemptions, %
-#   outflow 1990-91: code, abbr, abbr, name, returns, %, exemptions, %
+#   1990-91 (both):  code, abbr, name, returns, %, exemptions, %
+#   except Alabama91Out.xls, which has one extra abbr column:
+#                    code, abbr, abbr, name, returns, %, exemptions, %
 #   1992-94 (both):  code, abbr, name, returns, exemptions, income
 # (PS: no income column before 1992)
-get_layout <- function(year, type) {
-  if (year <= 1991 & type == "inflow") {
-    list(code = 1, abbr = 2, name = 3, n1 = 4, n2 = 6, agi = NA)
-  } else if (year <= 1991 & type == "outflow") {
+# n_cols = number of columns in the file, so the one 8-column file is caught
+get_layout <- function(year, type, n_cols) {
+  if (year <= 1991 & n_cols == 8) {
     list(code = 1, abbr = 2, name = 4, n1 = 5, n2 = 7, agi = NA)
+  } else if (year <= 1991) {
+    list(code = 1, abbr = 2, name = 3, n1 = 4, n2 = 6, agi = NA)
   } else {
     list(code = 1, abbr = 2, name = 3, n1 = 4, n2 = 5, agi = 6)
   }
@@ -96,9 +98,9 @@ read_old_file <- function(path, type, year) {
   own <- get_own_state(path)
   if (is.na(own)) return(NULL)   
   
-  cols <- get_layout(year, type)
   raw <- suppressMessages(read_excel(path, skip = 8, col_names = FALSE,
                                      col_types = "text"))
+  cols <- get_layout(year, type, ncol(raw))
   
   df <- tibble(
     code = str_trim(raw[[cols$code]]),
