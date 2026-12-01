@@ -66,3 +66,6 @@ data/
 src/*.o
 src/*.so
 src/*.dll
+
+# Result tables are small and go on GitHub (Person 5)
+!tables/*.csv
