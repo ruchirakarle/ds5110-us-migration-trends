@@ -23,6 +23,29 @@ years <- tibble(
 
 
 # ------------------------------------------------------------
+# 1b. Download the raw IRS files (only the ones that are missing)
+# ------------------------------------------------------------
+# 36 files: stateinflowXXXX.csv, stateoutflowXXXX.csv, XXXXinmigall.csv
+# so build_panel.R can run from scratch like the other cleaning scripts
+
+dir.create("data/raw/new", recursive = TRUE, showWarnings = FALSE)
+
+raw_files <- c(
+  paste0("stateinflow", years$code, ".csv"),
+  paste0("stateoutflow", years$code, ".csv"),
+  paste0(years$code, "inmigall.csv")
+)
+
+for (f in raw_files) {
+  path <- file.path("data/raw/new", f)
+  if (!file.exists(path)) {
+    download.file(paste0("https://www.irs.gov/pub/irs-soi/", f),
+                  destfile = path, mode = "wb")
+  }
+}
+
+
+# ------------------------------------------------------------
 # 2. Function to read and clean one state CSV file
 # ------------------------------------------------------------
 
