@@ -86,7 +86,8 @@ Figures are saved to `figures/` and tables to `tables/`.
 | Script | Question | Outputs |
 | --- | --- | --- |
 | `R/01_top10_states.R` | Which states have the most households moving in and out, before vs after COVID? | Figure 1a–c, Tables 1a–b |
-| `R/02_trends_maps.R` | How has net migration changed from 1990 to 2022, and where? | Figures 2, 3a–b |
+| `R/02_trends_maps.R` | How has net migration changed from 1990 to 2022, and where? | Figures 2a–b |
+| `irs_net_migration_maps.twbx` | Which states had the highest/lowest net migration, pre vs. post-COVID? | Figures 3a–f |
 | `R/03_income_patterns.R` | Are higher-income households leaving the losing states? | Figures 4a–b, Tables 4a–b |
 | `R/04_forecast_model.R` | What would migration have looked like without COVID? | Figure 5, forecasts |
 | `R/05_evaluation.R` | Is the model accurate, and did COVID push migration outside the forecast? | Tables 1–2, Figure 6 |
@@ -96,6 +97,7 @@ The forecasting model is a linear regression of each state's net migration rate 
 
 ## Repository Structure
 - `R/` – Data download, cleaning, analysis and modeling scripts
+- `Tableau/` – Tableau workbook file with map visualizations
 - `figures/` – Final figures (PNG)
 - `tables/` – Result tables (CSV)
 - `report/` – Final report
