@@ -46,5 +46,5 @@ print(fig_losers)
 
 # Save both figures to figures folder
 
-save_fig(fig_gainers, "fig2a_net_returns_gainers")
-save_fig(fig_losers, "fig2b_net_returns_losers")
+save_fig(fig_gainers, "fig2a_net_returns_gains")
+save_fig(fig_losers, "fig2b_net_returns_losses")
