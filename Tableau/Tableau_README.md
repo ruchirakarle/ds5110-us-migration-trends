@@ -9,7 +9,8 @@ The Tableau maps are an interactive exploration of U.S. domestic migration patte
 
 ## Static Figures & Workbook Files
 * **Figures 3a–3f:** View high-resolution exports in the [`figures/`](./figures) directory.
-* **Packaged Workbook:** Download the `.twbx` file in [`Tableau/`](./Tableau) 
+* **Packaged Workbook:** Download the `.twbx` file in [`Tableau/`](./Tableau).
+  * To view maps without Tableau Desktop, please use the [Tableau Public link](https://public.tableau.com/shared/M6RCWX3QR?:display_count=n&:origin=viz_share_link). 
 
 ## Data Sources
 * **Dataset:** [https://www.irs.gov/statistics/soi-tax-stats-migration-data]
