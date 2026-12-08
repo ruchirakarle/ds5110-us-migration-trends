@@ -104,7 +104,7 @@ The forecasting model is a linear regression of each state's net migration rate 
 - `data/` – Raw and cleaned data, created by the scripts (not tracked by Git)
 
 ## Tableau Live Dashboard
-Access the Tableau live dashboard with map visualizations via [this link](https://public.tableau.com/shared/RYTST84M2?:display_count=n&:origin=viz_share_link)
+Access the Tableau live dashboard with map visualizations using [this link](https://public.tableau.com/shared/RYTST84M2?:display_count=n&:origin=viz_share_link).
 
 ## Limitations
 - The data cover only households that file tax returns.
