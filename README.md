@@ -10,7 +10,7 @@ DS 5110 Project: Forecasting U.S. domestic migration trends in the absence of CO
 - Dhruhi S. Patel
 
 ## Abstract
-*(To be added after the analysis is complete.)*
+This project explores how domestic migration in the United States changed during the COVID-19 pandemic, since the rise of remote work and the increasing cost of living may have changed where people choose to live. Using IRS data on tax-filing households moving between states, the team compared migration before the pandemic (2017–2019) with the pandemic and recovery years (2020–2022), looked at the incomes of households moving in and out, and built a regression model on pre-pandemic trends to estimate what migration might have looked like without the pandemic. The project finds that Florida, Texas, North Carolina, South Carolina, and Tennessee gained the most households overall (more moving in than out) after 2020, while California, New York, Illinois, Massachusetts, and New Jersey lost the most. While California and New York lost more households than the model expected and Florida and Tennessee gained more, all ten states were back within the expected range by 2022. 
 
 ## Project Goals
 - Compare U.S. domestic migration before (2017–2019) and after (2020–2022) the COVID-19 pandemic
@@ -102,6 +102,9 @@ The forecasting model is a linear regression of each state's net migration rate 
 - `tables/` – Result tables (CSV)
 - `report/` – Final report
 - `data/` – Raw and cleaned data, created by the scripts (not tracked by Git)
+
+## Tableau Live Dashboard
+Access the Tableau live dashboard with map visualizations via [this link](https://public.tableau.com/shared/RYTST84M2?:display_count=n&:origin=viz_share_link)
 
 ## Limitations
 - The data cover only households that file tax returns.
