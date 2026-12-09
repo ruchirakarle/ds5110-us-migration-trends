@@ -10,7 +10,7 @@ gainers_df <- panel %>%
   filter(state %in% gainers)
 
 fig_gainers <- ggplot(gainers_df, aes(x = year, y = net_n1, color = state_name)) +
-  geom_vline(xintercept = c(2010.5, 2021.5), linetype = "dotted", color = "grey50") +
+  geom_vline(xintercept = c(2011, 2022), linetype = "dotted", color = "grey40") +
   geom_hline(yintercept = 0) +
   geom_line(linewidth = 1) +
   scale_x_continuous(breaks = scales::breaks_width(5)) +
@@ -30,7 +30,7 @@ losers_df <- panel %>%
   filter(state %in% losers)
 
 fig_losers <- ggplot(losers_df, aes(x = year, y = net_n1, color = state_name)) +
-  geom_vline(xintercept = c(2010.5, 2021.5), linetype = "dotted", color = "grey50") +
+  geom_vline(xintercept = c(2011, 2022), linetype = "dotted", color = "grey40") +
   geom_hline(yintercept = 0) +
   geom_line(linewidth = 1) +
   scale_x_continuous(breaks = scales::breaks_width(5)) +
